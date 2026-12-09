@@ -2,7 +2,7 @@
 
 离线单文件刷题应用，公开访问：
 
-https://qs-ss.github.io/immunology-practice-quiz/
+https://qs-ss.github.io/immunology-practice-quiz/docs/
 
 ## 功能
 
